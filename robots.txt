@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://khkp-homepage.de/sitemap.xml
+Sitemap: https://khkp.de/sitemap.xml
 
 # Block common spam bots
 User-agent: SemrushBot

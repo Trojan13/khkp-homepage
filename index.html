@@ -1,496 +1,138 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
   <meta charset="UTF-8">
-  <title>KHKP - Keine Hose Kein Problem | Deutschsprachige eSport Gaming Community</title>
-  <meta name="description" content="KHKP ist eine deutschsprachige eSport-Organisation aus 2018. Professionelle Gaming Community für Shooter, Party- und Fun-Spiele mit fairem Teamplay und regionalem Fokus.">
-  <meta name="keywords" content="KHKP, Gaming Community, eSport, Counter-Strike, Gaming Clan, Keine Hose Kein Problem, deutschsprachig, Gaming Team">
-  <meta name="author" content="KHKP Gaming Community">
-  <meta name="robots" content="index, follow">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Open Graph / Facebook -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KHKP – Keine Hose Kein Problem. Eine deutschsprachige Gaming-Community für Shooter, Party- und Fun-Spiele seit 2018.">
+  <meta name="theme-color" content="#0b1017">
+  <title>KHKP – Keine Hose Kein Problem</title>
+  <link rel="canonical" href="https://khkp.de/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://khkp-homepage.de/">
-  <meta property="og:title" content="KHKP - Keine Hose Kein Problem | Gaming Community">
-  <meta property="og:description" content="Deutschsprachige eSport-Organisation seit 2018. Professionelle Gaming Community für Shooter und Fun-Spiele.">
-  <meta property="og:image" content="img/cropped-Logo-3_2_5_5.png">
-  <meta property="og:locale" content="de_DE">
-  
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://khkp-homepage.de/">
-  <meta property="twitter:title" content="KHKP - Keine Hose Kein Problem | Gaming Community">
-  <meta property="twitter:description" content="Deutschsprachige eSport-Organisation seit 2018. Professionelle Gaming Community für Shooter und Fun-Spiele.">
-  <meta property="twitter:image" content="img/cropped-Logo-3_2_5_5.png">
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="32x32" href="img/cropped-Logo-3_2_5_5.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/cropped-Logo-3_2_5_5.png">
-  <link rel="apple-touch-icon" href="img/cropped-Logo-3_2_5_5.png">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://khkp-homepage.de/">
-  
-  <!-- Sitemap -->
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
-  
-  <!-- Preconnect for font optimization -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  
-  <!-- Preload critical fonts to prevent glyph bbox errors -->
-  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
-  
-  <!-- Google Fonts - Hestia -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Hestia:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">  <!-- FontAwesome für Icons - Updated version for better font handling -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <!-- AOS (Animate On Scroll) -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> <!-- Hover.css for button effects -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css" />
-  <!-- External CSS -->
-  <link rel="stylesheet" href="styles.css">
-  
-  <!-- JSON-LD Structured Data for SEO -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "KHKP - Keine Hose Kein Problem",
-    "alternateName": "KHKP Gaming Community",
-    "url": "https://khkp-homepage.de/",
-    "logo": "https://khkp-homepage.de/img/cropped-Logo-3_2_5_5.png",
-    "description": "Deutschsprachige eSport-Organisation seit 2018. Professionelle Gaming Community für Shooter, Party- und Fun-Spiele.",
-    "foundingDate": "2018",
-    "sameAs": [
-      "https://steamcommunity.com/groups/khkp"
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "General Inquiry",
-      "availableLanguage": "German"
-    },
-    "memberOf": {
-      "@type": "Organization",
-      "name": "Gaming Community"
-    }
-  }
-  </script>
+  <meta property="og:url" content="https://khkp.de/">
+  <meta property="og:title" content="KHKP – Keine Hose Kein Problem">
+  <meta property="og:description" content="Gaming, Teamplay und gute Leute. Die KHKP Community seit 2018.">
+  <meta property="og:image" content="https://khkp.de/img/cropped-Logo-3_2_5_5.png">
+  <link rel="icon" href="img/cropped-Logo-3_2_5_5.png" type="image/png">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
 </head>
-
-<body> 
-  <!-- Skip link for accessibility -->
-  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
-  
-  <!-- Navigation -->
-  <nav class="navbar" role="navigation" aria-label="Hauptnavigation">
-    <div class="nav-container">
-      <div class="nav-menu"> 
-        <a href="#home" class="nav-link" aria-label="Zur Startseite">Home</a> 
-        <a href="#squad" class="nav-link" aria-label="Unser Gaming Squad">Squad</a> 
-        <a href="#matches" class="nav-link" aria-label="Liga Matches und Ergebnisse">Matches</a> 
-        <a href="#contact" class="nav-link" aria-label="Kontakt und Impressum">Kontakt</a> 
-      </div>
-      <div class="nav-logo"> 
-        <img src="img/cropped-Logo-3_2_5_5.png" alt="KHKP - Keine Hose Kein Problem Gaming Community Logo"> 
+<body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="KHKP – zum Anfang">
+        <img src="img/cropped-Logo-3_2_5_5.png" alt="" width="42" height="42">
+        <span>KHKP<span class="brand-dot">.</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">Über uns</a>
+        <a href="#squad">Squad</a>
+        <a href="#matches">Matches</a>
+        <a href="#contact">Kontakt</a>
       </div>
     </div>
   </nav>
-  <header id="home" role="banner"> 
-    <!-- Epic Background Effects -->
-    <div id="particles-js"></div> 
-    <canvas id="matrix-bg"></canvas>
-    <div class="parallax-bg"> 
-      <img src="img/bg2.png" alt="Gaming Background - Cyberpunk Atmosphäre" class="bg-image"> 
-    </div>
-    
-    <!-- Weather Effects Canvas -->
-    <canvas id="weather-canvas"></canvas>
-    
-    <!-- Epic Gaming UI Overlays -->
-    <div class="gaming-overlay">
-      <div class="hud-element top-left">
-        <div class="status-bar">
-          <span class="status-label">STATUS:</span>
-          <span class="status-value loading-effect">ONLINE</span>
-        </div>
-        <div class="fps-counter">
-          <span class="fps-label">FPS:</span>
-          <span class="fps-value">144</span>
+
+  <header id="home" class="hero">
+    <div class="hero-inner wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Deutschsprachige Gaming-Community · seit 2018</p>
+        <h1>Keine Hose.<br><em>Kein Problem.</em></h1>
+        <p class="hero-text">Gute Leute, gemeinsame Runden und immer noch ein Match. Willkommen bei KHKP.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#squad">Lerne den Squad kennen <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://steamcommunity.com/groups/khkp">Zur Steam-Gruppe <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      
-      <div class="hud-element top-right">
-        <div class="ping-indicator">
-          <span class="ping-label">PING:</span>
-          <span class="ping-value">12ms</span>
-        </div>
-        <div class="server-status">
-          <span class="server-label">SERVER:</span>
-          <span class="server-value">EU-WEST</span>
-        </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-art-ring"></div>
+        <img src="img/dude.svg" alt="">
+        <span class="art-label">KHKP / EST. 2018</span>
       </div>
     </div>
-    
-    <div class="header-content">
-      <div class="logo-area" data-aos="fade-up" data-aos-duration="1000">
-        <div class="logo-container"> 
-          <img src="img/logo.png" class="main-logo glow-effect" alt="KHKP Logo"> 
-          <svg id="mascot-dude" class="mascot-svg" alt="KHKP Mascot" xmlns="http://www.w3.org/2000/svg"
-            style="min-width:300px;" viewBox="300 25 950 1000" shape-rendering="geometricPrecision"
-            text-rendering="geometricPrecision">
-            <defs>
-              <linearGradient id="enEs237kfMp10-fill" x1="788.26" y1="589.423" x2="866.572" y2="589.423"
-                spreadMethod="pad" gradientUnits="userSpaceOnUse">
-                <stop id="enEs237kfMp10-fill-0" offset="0%" stop-color="rgba(255,252,229,0)"></stop>
-                <stop id="enEs237kfMp10-fill-1" offset="100%" stop-color="#fff"></stop>
-              </linearGradient>
-              <linearGradient id="enEs237kfMp11-fill" x1="924.777" y1="558.187" x2="895.138" y2="569.706"
-                spreadMethod="pad" gradientUnits="userSpaceOnUse">
-                <stop id="enEs237kfMp11-fill-0" offset="0%" stop-color="#fff"></stop>
-                <stop id="enEs237kfMp11-fill-1" offset="75.93%" stop-color="rgba(255,255,255,0.0873)"></stop>
-                <stop id="enEs237kfMp11-fill-2" offset="94.97%" stop-color="rgba(255,252,229,0)"></stop>
-              </linearGradient>
-            </defs>
-            <!-- Body outline -->
-            <path
-              d="M788 665.33C735.21 681.5 737.33 714 737.33 714c-6 28 18.67 54.67 18.67 54.67 14.2 22.21 10.67 40 10.67 40-4.67 22-27.33 17.33-27.33 17.33-29.33 5.33-74.67-4.67-74.67-4.67-26.67-10.67 8-14 8-14 45.33 4 11.33-34 11.33-34C629.33 678.67 708.67 620 708.67 620c-57.33-92.67-54.08-134-54.08-134 19.25-31.33 55.42-46.67 55.42-46.67M673.33 384c-14 12.67-20.67 13.33-36.67 48.26s-12 21.07-25.69 23.74-10.98-23.33-20.31-23.73 4 15.73 4 15.73-6.67-11.33-15.33-15.33c-8.67-4 6.67 23.33 4 20s-2.67-8.67-12.67-6.67 6 15.33 6 15.33 25.17 61.33 77.92 24.67m153.75 52.33c5-4.67 17 1.67 17 1.67s36.67 22 38 68c0 0 4.67 50.67-75.33 57.33 0 0-16 22.67-16 46.67 0 0 0 18 13.33 38 0 0-18-.67-24 8 0 0 14.67 25.33 52 27.33 0 0 8.7 14.3 10-60 .23-13.22 8.59-19.36 24.8-47.76 25.2-44.13-2.42-49.77 21.97-49.12 37.67 1 72.89-36.45 39.84-88.45-17.59-27.67-34.12-33.8-39.95-41.33-28.22-36.44-22.67-37.33-35.33-85.33-2.97-11.24-14.67-27.26-13.33-43.33 3.33-40 52-160.69-82.67-160.67-94.69.02-101.55 84.85-88.24 135.89 5.7 21.86 15.08 38.03 22.9 38.78 0 0 23.33-3.33 23.83 16"
-              fill="none" stroke="#fff" stroke-width="6" stroke-miterlimit="10"></path>
-            <!-- Hair -->
-            <path fill="#fff" d="M657.77 366.06s33.57 9.27 17.57-28.73c-1.57-3.74-5.14 13.78-24.9 7.89l7.33 20.84Z">
-            </path>
-            <!-- Eye -->
-            <ellipse fill="#fff" rx="7.31" ry="14" transform="translate(669.02 300)"></ellipse>
-            <!-- Mouth -->
-            <path d="M826.67 526s-6 4.33-1.33 14" fill="none" stroke="#fff" stroke-width="6" stroke-miterlimit="10">
-            </path>
-            <!-- Animated Shorts Group -->
-            <g id="mascot-shorts" class="mascot-shorts-svg">
-              <path
-                d="M675.668 564.164s20.75 44.7 28.78 52.38c2.66 2.54 2.99-12.48-24.79 27.96-3.11 4.52 16.44-.67 20.44 8s19.88 6.67 21.28 8.67 19.39 7.33 20.72 14 7.94 7.93 7.94 7.93l38.06-21.27-10.9 21.26s13.57-6.07 16.24 0 16-4.74 17.33 0 2.65 9.32 12.89 12.07c13.21 3.56 10.61 7.52 12.22 4.67 33.56-59.49 52-59.49 80.89-86 30.13-27.65 24-75.06-50-129.2"
-                fill="#29abe2"></path>
-              <path fill="#0071bc" d="m857.428 471.174-188.31 78.84 6.55 14.15 191.1-79.52z"></path>
-              <path d="M788.26 663.93c163.3-46.61 22.66-165.72 9.33-147.05" opacity=".6" fill="url(#enEs237kfMp10-fill)"
-                transform="translate(.098 -3.496)"></path>
-              <path
-                d="M895.15 569.75c-6.92-17.82-5.9-34.84 2.28-38.02s20.43 8.68 27.36 26.5 5.9 34.84-2.28 38.02c-8.19 3.18-20.44-8.69-27.36-26.5Z"
-                opacity=".6" fill="url(#enEs237kfMp11-fill)" transform="translate(.098 -3.496)"></path>
-              <!-- Shorts details -->
-              <path
-                d="M727.948 554.304c.96-2.83 3.19-5.26 6.06-6.41 5.09-2.02 10.67.38 12.7 5.47 2.48 6.24-1.1 13.55-6.53 24.63l-.01.03-1.53 3.13-3.26-1.21-.09-.03c-11.53-4.33-19.14-7.18-21.61-13.41-2.02-5.09.38-10.67 5.47-12.7 2.87-1.14 6.16-.9 8.8.5Zm123.9-46.5c.96-2.83 3.19-5.26 6.06-6.41 5.09-2.02 10.67.38 12.7 5.47 2.48 6.24-1.1 13.55-6.53 24.63l-.01.03-1.53 3.13-3.26-1.21-.09-.03c-11.53-4.33-19.14-7.18-21.61-13.41-2.02-5.09.38-10.67 5.47-12.7 2.87-1.14 6.16-.9 8.8.5Zm-52.58 42.82c.96-2.83 3.19-5.26 6.06-6.41 5.09-2.02 10.67.38 12.7 5.47 2.48 6.24-1.1 13.55-6.53 24.63l-.01.03-1.53 3.13-3.26-1.21-.09-.03c-11.53-4.33-19.14-7.18-21.61-13.41-2.02-5.09.38-10.67 5.47-12.7 2.87-1.14 6.16-.9 8.8.5Zm-60.25 74.69c2.98-.15 6.07 1.03 8.18 3.28 3.75 3.99 3.56 10.07-.43 13.82-4.89 4.6-13.01 3.95-25.31 2.97h-.03l-3.47-.27-.07-3.47v-.09c-.21-12.31-.35-20.44 4.54-25.03 3.99-3.75 10.07-3.56 13.82.43 2.11 2.24 3.1 5.39 2.77 8.36Zm41.81 10.39c2.98-.15 6.07 1.03 8.18 3.28 3.75 3.99 3.56 10.07-.43 13.82-4.89 4.6-13.01 3.95-25.31 2.97h-.03l-3.47-.27-.07-3.47v-.09c-.21-12.31-.35-20.44 4.54-25.03 3.99-3.75 10.07-3.56 13.82.43 2.11 2.24 3.1 5.39 2.77 8.36Zm43.16 21.87c2.98-.15 6.07 1.03 8.18 3.28 3.75 3.99 3.56 10.07-.43 13.82-4.89 4.6-13.01 3.95-25.31 2.97h-.03l-3.47-.27-.07-3.47v-.09c-.21-12.31-.35-20.44 4.54-25.03 3.99-3.75 10.07-3.56 13.82.43 2.12 2.25 3.1 5.39 2.77 8.36Zm49.51-12.85c-2.12-2.25-5.2-3.43-8.18-3.28.33-2.97-.65-6.12-2.77-8.37-3.75-3.99-9.83-4.18-13.82-.43-4.88 4.59-4.75 12.71-4.54 25.03v.09l.07 3.47 3.47.27h.03c5.06.4 9.41.75 13.12.69 4.97-6.06 9.67-10.93 14.27-15.13-.43-.82-.97-1.61-1.65-2.34Zm7.44-74.97c2.36-1.83 5.56-2.63 8.59-1.99 5.36 1.12 8.69 6.21 7.56 11.57-1.38 6.57-8.4 10.69-19.05 16.92l-.03.02-3 1.77-2.04-2.81-.06-.08c-7.22-9.98-11.98-16.56-10.61-23.11 1.12-5.36 6.22-8.69 11.57-7.56 3.03.63 5.64 2.65 7.07 5.27Zm-59.75 25.27c2.07-2.15 5.12-3.41 8.21-3.23 5.46.33 9.5 4.88 9.17 10.34-.4 6.7-6.75 11.8-16.37 19.53l-.02.02-2.71 2.19-2.43-2.48-.07-.07c-8.6-8.81-14.28-14.63-13.87-21.32.33-5.46 4.88-9.5 10.34-9.17 3.07.18 5.95 1.8 7.75 4.19Z"
-                fill="#d4145a"></path>
-            </g>
-          </svg>
-        </div>
-        <div class="subtitle"> <span id="typed-text"></span> <br> <span class="subtitle-small" data-aos="fade-up"
-            data-aos-delay="500">Willkommen auf unserer Clan-Website</span> </div>
-      </div>
-    </div>
+    <div class="hero-bottom wrap"><span>GEMEINSAM ZOCKEN. GEMEINSAM LACHEN.</span><a href="#about">Mehr entdecken ↓</a></div>
   </header>
-  <main id="main-content" role="main">
-    <section class="intro-section" data-aos="fade-up" data-aos-duration="800" aria-labelledby="intro-heading">
-      <h1 id="intro-heading" class="cyber-title">Erfolg ist kein Glück.</h1>
-      <p class="cyber-text">Sondern nur das Ergebnis von Nicht-Aufgeben und Armying. Der Loot zählt leider nichts
-        zurück, es kommt auch nicht darauf an, was du weißt. Du bist kacke oder nicht.</p>
-      <div class="features" role="region" aria-label="Unsere Gaming Stärken">
-        <article class="feature cyber-card hvr-grow" data-aos="fade-up" data-aos-delay="100"> 
-          <i class="fas fa-bullseye cyber-icon" aria-hidden="true"></i>
-          <h2>Aim</h2>
-          <p>Über unser Aiming redet man weit zu selten – der Faktor, der den Gegner im Spawn zurücklässt. Und gemeinsam
-            auf Augenhöhe schießt nur ein Squad.</p>
-        </article>
-        <article class="feature cyber-card hvr-grow" data-aos="fade-up" data-aos-delay="200"> 
-          <i class="fas fa-globe-europe cyber-icon" aria-hidden="true"></i>
-          <h2>Regional</h2>
-          <p>Wir spielen zusammen regelmäßig, und sind fast nur Talente aus dem Großraum und der Nachbarschaft
-            vertreten!</p>
-        </article>
-        <article class="feature cyber-card hvr-grow" data-aos="fade-up" data-aos-delay="300"> 
-          <i class="fas fa-users cyber-icon" aria-hidden="true"></i>
-          <h2>Community</h2>
-          <p>Es ist nicht das Ausharren, sondern der Spaß an einer Community, der uns vorantreibt. Unsere Gemeinschaft
-            ist der wahre Motor des Erfolgs.</p>
-        </article>
+
+  <main id="main-content">
+    <section id="about" class="section wrap">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> DAS SIND WIR</p><h2>Mehr als nur<br><em>ein Squad.</em></h2></div>
+        <p>Seit 2018 verbinden wir Spieler aus der Umgebung und online. Ob Shooter, Party- oder Fun-Spiel: Hauptsache zusammen und mit Spaß dabei.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card"><span class="card-number">01 / AIM</span><h3>Zusammen besser.</h3><p>Ein gutes Team hält zusammen – vom ersten Spawn bis zur letzten Runde.</p></article>
+        <article class="value-card"><span class="card-number">02 / REGIONAL</span><h3>Hier zu Hause.</h3><p>Aus der Nachbarschaft und darüber hinaus: Wir finden immer einen Platz in der Lobby.</p></article>
+        <article class="value-card"><span class="card-number">03 / COMMUNITY</span><h3>Spaß zuerst.</h3><p>Faire Spiele, gute Sprüche und eine Gemeinschaft, die auch nach dem Match bleibt.</p></article>
       </div>
     </section>
-    <section class="countdown-section" data-aos="zoom-in" data-aos-duration="1000" aria-labelledby="countdown-heading">
-      <h2 id="countdown-heading" class="visually-hidden">Countdown Timer</h2>
-      <div class="countdown-container" role="timer" aria-live="polite" aria-label="Live Countdown Timer">
-        <div class="countdown-box cyber-neon" data-aos="flip-left" data-aos-delay="100"> 
-          <span aria-label="Tage">00</span>
-          <div class="countdown-label">Days</div>
+
+    <section id="squad" class="section squad-section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> DIE MENSCHEN DAHINTER</p><h2>Unser <em>Squad.</em></h2></div>
+          <p>Viele Persönlichkeiten, ein gemeinsames Ziel: zusammen eine gute Zeit haben. Das sind einige der Gesichter hinter KHKP.</p>
         </div>
-        <div class="countdown-box cyber-neon" data-aos="flip-left" data-aos-delay="200"> 
-          <span aria-label="Stunden">00</span>
-          <div class="countdown-label">Hours</div>
-        </div>
-        <div class="countdown-box cyber-neon" data-aos="flip-left" data-aos-delay="300"> 
-          <span aria-label="Minuten">00</span>
-          <div class="countdown-label">Minutes</div>
-        </div>
-        <div class="countdown-box cyber-neon" data-aos="flip-left" data-aos-delay="400"> 
-          <span aria-label="Sekunden">00</span>
-          <div class="countdown-label">Seconds</div>
+        <div class="squad-grid">
+          <article class="squad-card"><img src="img/42.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">COMMUNITY SPIRIT</p><h3>42amStart</h3><p>Immer am Start, immer einen flotten Spruch und zur richtigen Zeit da. Gerade dann, wenn es Bier gibt.</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">SNIPER GOD</p><h3>Mirrorfy</h3><p>Schießt wie ein junger Gott, rennt wie ein Wiesel und hat immer Bock zu zocken. Außer in der Raucherpause.</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">TEAM SUPPORT</p><h3>Ela</h3><p>Eigentlich Mirrorfy, doch ihr Name wurde geklaut. Viele Skillpoints für die gute Seele, ein paar weniger fürs Aim.</p></div></article>
+          <article class="squad-card"><img src="img/om3ga.gif" alt="" loading="lazy" width="128" height="128"><div><p class="role">PHANTOM PLAYER</p><h3>OM3GA</h3><p>Es heißt, wenn du allein im TS dreimal Erik sagst, spawnt er und spielt mit dir zusammen.</p></div></article>
+          <article class="squad-card"><img src="img/daugel.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">BATTLEFIELD KING</p><h3>Daugelmeier</h3><p>In CS und Valo noch zu schlagen. Wenn du ihm aber in Battlefield begegnest: lauf!</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">SILENT HUNTER</p><h3>PC Fleischer</h3><p>Auf leisen Sohlen kreist er die Gegner ein und umrundet dafür auch mal die halbe Map.</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">KILL-COUNT LEGEND</p><h3>Hannes</h3><p>Erfinder der „Hannes“-Grenze: 20 Kills und das Game war ein Erfolg. Alles darunter: Schmutz!</p></div></article>
+          <article class="squad-card"><img src="img/Honix.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">TACTICAL GENIUS</p><h3>Tinkmaster Honix</h3><p>Das T für seinen taktischen Einsatz von Utility und das G für die Genauigkeit beim Schießen.</p></div></article>
+          <article class="squad-card"><img src="img/leon.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">PRO POTENTIAL</p><h3>xen0L</h3><p>Manche munkeln, mit einem koordinierteren Team stünde seiner Valo-Pro-Karriere nichts im Weg.</p></div></article>
+          <article class="squad-card"><img src="img/vince.gif" alt="" loading="lazy" width="128" height="128"><div><p class="role">UNIVERSAL CHAMPION</p><h3>Vince</h3><p>Ob Shooter, MOBA oder Rocket League: Vince spielt, um zu gewinnen.</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">SOULS-LIKE GOD</p><h3>Kontroller</h3><p>Für fast jedes Spiel zu überzeugen. Hauptsache, es hat irgendwo Bling Bling und/oder Anime Girls.</p></div></article>
+          <article class="squad-card"><img src="img/mirrorfy.jpg" alt="" loading="lazy" width="128" height="128"><div><p class="role">KHKP SQUAD</p><h3>Freshdachs</h3><p>Teil unserer Community.</p></div></article>
         </div>
       </div>
     </section>
-    <section id="squad" class="squad-section" aria-labelledby="squad-heading">
-      <h2 id="squad-heading" class="cyber-title" data-aos="fade-down">Unser Squad</h2>
-      <p class="cyber-text" data-aos="fade-up">KHKP ist eine deutschsprachige eSport-Organisation, die 2018 gegründet
-        wurde und seit jeher aktive Shooter-, Party- und Fun-Spieler aus der Umgebung und dem Online-Bereich vereint.<br> Unser
-        Anspruch ist es, nachhaltig, fair und immer als verlässliche und coole Community zu agieren.</p>
-      <div class="squad-grid" role="region" aria-label="Gaming Squad Mitglieder">
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="100" data-steam-id="76561198182901639">
-          <div class="card-glow"></div> 
-          <img src="/img/42.jpg" alt="42amStart - KHKP Gaming Community">
-          <div class="squad-name">42amStart</div>
-          <div class="squad-role">Community Spirit</div>
-          <div class="squad-desc">Immer am Start, immer nen flotten Spruch, immer da, zur richtigen Zeit. Gerade dann, wenn es Bier gibt.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="200" data-steam-id="76561198110124196">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Mirrorfy - Sniper Spezialist von KHKP">
-          <div class="squad-name">Mirrorfy</div>
-          <div class="squad-role">Sniper God</div>
-          <div class="squad-desc">Schießt wie ein junger Gott, rennt wie ein junges Wiesel, immer Bock zu zocken. Außer in der Raucherpause.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="300" data-steam-id="76561198050134862">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Ela - Gute Seele von KHKP">
-          <div class="squad-name">Ela</div>
-          <div class="squad-role">Team Support</div>
-          <div class="squad-desc">Eigentlich Mirrorfy, doch ihr Name wurde geklaut. Bei den ganzen Skillpoints im Feat. "Gute Seele" fehlen leider ein paar beim "Aim" :D</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="400" data-steam-id="76561198105068599">
-          <div class="card-glow"></div> 
-          <img src="/img/om3ga.gif" alt="OM3GA - Mysteriöser Gaming Partner von KHKP">
-          <div class="squad-name">OM3GA</div>
-          <div class="squad-role">Phantom Player</div>
-          <div class="squad-desc">Es wird gesagt, wenn du alleine auf dem TS in einem Channel bist, dreimal Erik sagst, spawnt er und spielt mit dir zusammen.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="500" data-steam-id="76561198036711420">
-          <div class="card-glow"></div> 
-          <img src="/img/daugel.jpg" alt="Daugelmeier - Battlefield Spezialist von KHKP">
-          <div class="squad-name">Daugelmeier</div>
-          <div class="squad-role">Battlefield King</div>
-          <div class="squad-desc">In CS und Valo noch halbwegs zu schlagen, wenn du ihm aber in Battlefield o.Ä. begegnest - lauf!</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="600" data-steam-id="76561198032856594">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Fleischer - Taktiker von KHKP">
-          <div class="squad-name">PC Fleischer</div>
-          <div class="squad-role">Silent Hunter</div>
-          <div class="squad-desc">Psst. Hörst du es? Warte noch 'ne halbe Stunde. Dann ist Fleischer nämlich da. Auf leisen Sohlen kreist er die Gegner ein und umrundet die halbe Map.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="700" data-steam-id="76561198182901639">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Hannes - Gründer von KHKP">
-          <div class="squad-name">Hannes</div>
-          <div class="squad-role">Kill-Count Legend</div>
-          <div class="squad-desc">Erfinder der "Hannes"-Grenze. 20 Kills und das Game war ein Erfolg. Alles darunter: Schmutz!</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="800" data-steam-id="76561198110124197">
-          <div class="card-glow"></div> 
-          <img src="/img/Honix.jpg" alt="Tinkmaster Honix - Taktischer Spieler von KHKP">
-          <div class="squad-name">Tinkmaster Honix</div>
-          <div class="squad-role">Tactical Genius</div>
-          <div class="squad-desc">Das T für seinen taktischen Einsatz von Utility und das G für die Genauigkeit beim Schießen.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="900" data-steam-id="76561198036711420">
-          <div class="card-glow"></div> 
-          <img src="/img/leon.jpg" alt="xen0L - Developer und Pro-Gamer von KHKP">
-          <div class="squad-name">xen0L</div>
-          <div class="squad-role">Pro Potential</div>
-          <div class="squad-desc">Manche munkeln mit einem anderen (koordinierteren und besseren) Team stünde seiner Valo-Pro-Karriere nichts im Weg.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="1000" data-steam-id="76561198105068599">
-          <div class="card-glow"></div> 
-          <img src="/img/vince.gif" alt="Vince - Allround Gaming Champion von KHKP">
-          <div class="squad-name">Vince</div>
-          <div class="squad-role">Universal Champion</div>
-          <div class="squad-desc">Ob Shooter, MOBA, Rocket League oder Schnick Schnack Schnuck mit dem 2-jährigen Neffen. Vince spielt, um zu gewinnen, zu vernichten.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="1100" data-steam-id="76561198032856595">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Kontroller - Souls-Like Gaming God von KHKP">
-          <div class="squad-name">Kontroller</div>
-          <div class="squad-role">Souls-Like God</div>
-          <div class="squad-desc">Souls-Like-God der Truppe. Aber sonst zu eigentlich jedem Game zu überzeugen. Hauptsache es hat irgendwo Bling Bling und/oder Anime Girls.</div>
-        </article>
-        <article class="squad-card cyber-card hvr-float" data-aos="fade-up" data-aos-delay="1200" data-steam-id="76561198032856596">
-          <div class="card-glow"></div> 
-          <img src="/img/mirrorfy.jpg" alt="Freshdachs - KHKP Gaming Community">
-          <div class="squad-name">Freshdachs</div>
-          <div class="squad-role">-</div>
-          <div class="squad-desc">-</div>
-        </article>
+
+    <section id="matches" class="section wrap">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> AUS DER COMMUNITY</p><h2>Stimmen zum <em>Spiel.</em></h2></div>
+        <p>Ob Sieg oder Niederlage: Die besten Sprüche bleiben hängen.</p>
+      </div>
+      <div class="quotes-grid">
+        <blockquote><p>„Das wird eh richtig gut.“</p><cite>— brodee</cite></blockquote>
+        <blockquote><p>„Man weiß nie, was passieren wird.“</p><cite>— sh4rkz</cite></blockquote>
+        <blockquote><p>„Ihr spielt wie 'ne Wand aus Granit.“</p><cite>— shneexel</cite></blockquote>
       </div>
     </section>
-    <section id="matches" class="matches-section" aria-labelledby="matches-heading">
-      <h2 id="matches-heading" class="cyber-title" data-aos="fade-down">Liga Matches</h2>
-      <div class="match-bubbles" role="region" aria-label="Liga Match Ergebnisse und Zitate">
-        <article class="bubble cyber-card hvr-pulse" data-aos="zoom-in" data-aos-delay="100"> 
-          <img src="/img/mirrorfy.jpg" alt="brodee Gaming Profile">
-          <div class="bubble-name">brodee</div>
-          <div class="bubble-desc">„Das wird eh richtig gut."</div>
-        </article>
-        <article class="bubble cyber-card hvr-pulse" data-aos="zoom-in" data-aos-delay="200"> 
-          <img src="/img/mirrorfy.jpg" alt="sh4rkz Gaming Profile">
-          <div class="bubble-name">sh4rkz</div>
-          <div class="bubble-desc">„Man weiß nie, was passieren wird."</div>
-        </article>
-        <article class="bubble cyber-card hvr-pulse" data-aos="zoom-in" data-aos-delay="300"> 
-          <img src="/img/mirrorfy.jpg" alt="shneexel Gaming Profile">
-          <div class="bubble-name">shneexel</div>
-          <div class="bubble-desc">„Ihr spielt wie 'ne Wand aus Granit."</div>
-        </article>
+
+    <section class="section highlights-section">
+      <div class="wrap highlights-grid">
+        <div>
+          <p class="eyebrow"><span></span> KHKP IN ACTION</p>
+          <h2>Gute Runden.<br><em>Gute Geschichten.</em></h2>
+          <p>Unsere Gaming-Momente gibt es auch auf YouTube. Schau vorbei und entdecke die Highlights des Squads.</p>
+          <a class="button button-primary" href="https://www.youtube.com/@keinehosekeinproblem9447">Zum YouTube-Kanal <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="video-card" href="https://www.youtube.com/watch?v=G21T30vdDTE" aria-label="KHKP Gaming Highlight auf YouTube ansehen">
+          <span class="play-icon" aria-hidden="true">▶</span>
+          <span><strong>Gaming Highlights</strong><small>Video auf YouTube ansehen ↗</small></span>
+        </a>
       </div>
     </section>
-    
-    <!-- YOUTUBE SECTION -->
-    <section class="youtube-section" data-aos="fade-up" data-aos-duration="1000" aria-labelledby="youtube-heading">
-      <h2 id="youtube-heading" class="cyber-title" data-aos="fade-down">KHKP Gaming Content</h2>
-      <p class="cyber-text" data-aos="fade-up">Erlebe unsere epischen Gaming-Momente und folge unserem Kanal für die neuesten Highlights!</p>
-      
-      <div class="youtube-container" role="region" aria-label="KHKP YouTube Content">
-        
-        <!-- Featured Video -->
-        <article class="featured-video cyber-card" data-aos="zoom-in" data-aos-delay="200">
-          <div class="video-glow"></div>
-          <div class="video-wrapper">
-            <iframe 
-              width="560" 
-              height="315" 
-              src="https://www.youtube.com/embed/G21T30vdDTE?si=KO-4Q4MBh0tMWNXt" 
-              title="KHKP Gaming Highlight Video" 
-              frameborder="0" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-              referrerpolicy="strict-origin-when-cross-origin" 
-              allowfullscreen
-              loading="lazy">
-            </iframe>
-          </div>
-          <div class="video-info">
-            <h3 class="video-title">Latest Gaming Highlights</h3>
-            <p class="video-desc">Schau dir unsere neuesten Gaming-Highlights an und erlebe KHKP in Action!</p>
-          </div>
-        </article>
-        
-        <!-- Channel CTA -->
-        <article class="channel-cta cyber-card hvr-grow" data-aos="fade-up" data-aos-delay="400">
-          <div class="card-glow"></div>
-          <div class="cta-content">
-            <i class="fab fa-youtube cyber-icon youtube-icon" aria-hidden="true"></i>
-            <h3 class="cta-title">Folge unserem YouTube Kanal</h3>
-            <p class="cta-desc">Verpasse keine epischen Gaming-Momente und abonniere unseren Kanal für regelmäßige Updates!</p>
-            <a 
-              href="https://www.youtube.com/@keinehosekeinproblem9447" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="youtube-btn cyber-button hvr-pulse"
-              aria-label="KHKP YouTube Kanal besuchen">
-              <i class="fab fa-youtube" aria-hidden="true"></i>
-              Kanal Abonnieren
-            </a>
-          </div>
-        </article>
-        
-      </div>
-    </section>
-    
-    <!-- ADVANCED EPIC FEATURES SECTION -->
-    <section class="advanced-features-section" data-aos="fade-up" data-aos-duration="1000" aria-labelledby="features-heading">
-      <h2 id="features-heading" class="cyber-title">Epic Gaming Features</h2>
-      <div class="advanced-features-grid" role="region" aria-label="Interaktive Gaming Features">
-        
-        <!-- Holographic 3D Models -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="100">
-          <h3 class="cyber-title">Holographic Models</h3>
-          <canvas id="hologram-canvas" aria-label="3D Hologramm Display"></canvas>
-        </article>
-        
-        <!-- AI Chatbot -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="200">
-          <div class="ai-chat-container" role="application" aria-label="KI Gaming Assistent">
-            <div class="chat-header">AI Gaming Assistant</div>
-            <div class="chat-messages" role="log" aria-live="polite"></div>
-            <div class="chat-input-container">
-              <input type="text" class="chat-input" placeholder="Ask me anything about KHKP..." aria-label="Chat Eingabe">
-              <button class="chat-send" aria-label="Nachricht senden">🚀</button>
-            </div>
-          </div>
-        </article>
-        
-        <!-- Interactive Mini-Game -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="300">
-          <div class="mini-game-container" role="application" aria-label="Reflex Training Spiel">
-            <div class="game-header">
-              <h3>Reflex Trainer</h3>
-            </div>
-            <div class="game-controls">
-              <button class="game-start" aria-label="Spiel starten">Start Game</button>
-              <div class="game-score" aria-live="polite">Score: 0</div>
-            </div>
-            <div class="game-area" role="region" aria-label="Spielbereich"></div>
-          </div>
-        </article>
-        
-        <!-- Sound Visualizer -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="400">
-          <div class="sound-visualizer">
-            <h3 class="cyber-title">Sound Visualizer</h3>
-            <canvas id="visualizer-canvas" aria-label="Audio Visualizer"></canvas>
-          </div>
-        </article>
-        
-        <!-- Server Status -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="500">
-          <div class="server-status">
-            <div class="server-header">Live Server Status</div>
-            <div class="server-list" role="status" aria-live="polite"></div>
-          </div>
-        </article>
-        
-        <!-- Performance Monitor -->
-        <article class="feature-container" data-aos="zoom-in" data-aos-delay="600">
-          <div class="performance-monitor">
-            <div class="perf-header">System Performance</div>
-            <div class="perf-monitor" role="status" aria-live="polite"></div>
-          </div>
-        </article>
-        
+
+    <section class="section wrap game-section" aria-labelledby="game-heading">
+      <div><p class="eyebrow"><span></span> KLEINE PAUSE?</p><h2 id="game-heading">Teste dein <em>Aim.</em></h2><p>Triff in 30 Sekunden so viele Ziele wie möglich. Funktioniert mit Maus, Touch und Tastatur.</p></div>
+      <div class="game-panel">
+        <div class="game-toolbar"><button class="button button-primary" id="game-start" type="button">Spiel starten</button><div class="game-stats"><span id="game-score">Punkte: 0</span><span id="game-time">Zeit: 30 s</span></div></div>
+        <div id="game-area" class="game-area" aria-label="Spielfeld"><p id="game-message" role="status">Bereit für eine Runde?</p></div>
+        <noscript>Für den Reflex-Trainer wird JavaScript benötigt.</noscript>
       </div>
     </section>
   </main>
-  
-  <!-- Theme Toggle Button -->
-  <button class="theme-toggle" title="Switch Theme" aria-label="Farbschema wechseln">🎨</button>
-  
-  <!-- 3D Models Toggle Button -->
-  <button class="models-toggle" title="Toggle 3D Models" aria-label="3D Modelle ein/ausschalten">🎲</button>
-  
-  <footer id="contact" role="contentinfo">
-    <nav class="footer-links" aria-label="Footer Navigation"> 
-      <a href="impressum.html" rel="noopener">Impressum</a> 
-      <a href="datenschutz.html" rel="noopener">Datenschutz</a> 
-    </nav>
-    <div>© KHKP 2018-2025 · Hosted in Low-End-LAN-World</div>
-  </footer> <!-- Modern JavaScript Libraries -->  <!-- GSAP for advanced animations -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
-  <!-- Particles.js for background effects -->
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script> <!-- Three.js for 3D effects -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <!-- Typed.js for typing animation -->
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script> <!-- AOS (Animate On Scroll) -->
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> <!-- External JavaScript -->
-  <script src="script.js"></script>
-</body>
 
+  <footer id="contact" class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="footer-brand" href="#home">KHKP<span>.</span></a><p>Keine Hose. Kein Problem.<br>Gemeinsam seit 2018.</p></div>
+      <div><h2>Bleib in Kontakt</h2><a href="https://steamcommunity.com/groups/khkp">Steam-Gruppe ↗</a><a href="https://www.youtube.com/@keinehosekeinproblem9447">YouTube ↗</a></div>
+      <div><h2>Das Kleingedruckte</h2><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+    </div>
+    <div class="wrap footer-bottom">© KHKP · Hosted in Low-End-LAN-World <a href="#home">Zurück nach oben ↑</a></div>
+  </footer>
+</body>
 </html>
